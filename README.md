@@ -14,11 +14,14 @@ exits only: take-profit, stop (−4%/−6%), trailing lock, hard time stop
 is met even in a quiet window. Deterministic: no clock, environment, or
 randomness, so two runs on the same bars are byte-identical.
 
-Measured on this competition's dev window before submitting (own replay,
-then the kit's grade-local): see the entry title for the graded figure.
-Rolling cold-start 72h windows and a mirrored up-regime were checked so the
-parameters sit on a plateau, not a single fitted point, and the result
-stays positive at double fees.
+Measured on this competition's dev window with the kit's grade-local
+before submitting: net PnL +$894.80 on $10,000 (+8.95%), 36 trades across
+5 symbols, max drawdown 2.48%, and +$821.55 at double fees, reproduced
+byte-for-byte across the grader's two runs. Rolling cold-start 72h windows
+(median +$80, mean +$178, worst −$134, beating buy-and-hold 8/9) and a
+mirrored up-regime (median +$91) were checked so the parameters sit on a
+plateau, not a single fitted point. The final is a fresh 72h window, so
+these are dev figures, not a promise.
 
 ## Run it
 
